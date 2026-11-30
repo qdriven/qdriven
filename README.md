@@ -65,11 +65,11 @@ Project registry maintained in [qdriven/innate-apps](https://github.com/qdriven/
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#2](https://github.com/qdriven/keepit/pull/2) in [qdriven/keepit](https://github.com/qdriven/keepit)
-2. 🗣 Commented on [#1](https://github.com/qdriven/keepit/issues/1#issuecomment-7240181833) in [qdriven/keepit](https://github.com/qdriven/keepit)
-3. ❗ Opened issue [#1](https://github.com/qdriven/keepit/issues/1) in [qdriven/keepit](https://github.com/qdriven/keepit)
-4. 🎉 Merged PR [#6](https://github.com/qdriven/innate-vytdl/pull/6) in [qdriven/innate-vytdl](https://github.com/qdriven/innate-vytdl)
-5. 💪 Opened PR [#6](https://github.com/qdriven/innate-vytdl/pull/6) in [qdriven/innate-vytdl](https://github.com/qdriven/innate-vytdl)
+1. 🎉 Merged PR [#2](https://github.com/qdriven/keepit/pull/2) in [qdriven/keepit](https://github.com/qdriven/keepit)
+2. 🔒 Closed issue [#1](https://github.com/qdriven/keepit/issues/1) in [qdriven/keepit](https://github.com/qdriven/keepit)
+3. 💪 Opened PR [#2](https://github.com/qdriven/keepit/pull/2) in [qdriven/keepit](https://github.com/qdriven/keepit)
+4. 🗣 Commented on [#1](https://github.com/qdriven/keepit/issues/1#issuecomment-7240181833) in [qdriven/keepit](https://github.com/qdriven/keepit)
+5. ❗ Opened issue [#1](https://github.com/qdriven/keepit/issues/1) in [qdriven/keepit](https://github.com/qdriven/keepit)
 <!--END_SECTION:activity-->
 
 ---
