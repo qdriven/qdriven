@@ -65,11 +65,11 @@ Project registry maintained in [qdriven/innate-apps](https://github.com/qdriven/
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#17](https://github.com/variableway/innate-daily/issues/17) in [variableway/innate-daily](https://github.com/variableway/innate-daily)
-2. 🔒 Closed issue [#1](https://github.com/qdriven/keepit/issues/1) in [qdriven/keepit](https://github.com/qdriven/keepit)
-3. 💪 Opened PR [#2](https://github.com/qdriven/keepit/pull/2) in [qdriven/keepit](https://github.com/qdriven/keepit)
-4. 🗣 Commented on [#1](https://github.com/qdriven/keepit/issues/1#issuecomment-7240181833) in [qdriven/keepit](https://github.com/qdriven/keepit)
-5. ❗ Opened issue [#1](https://github.com/qdriven/keepit/issues/1) in [qdriven/keepit](https://github.com/qdriven/keepit)
+1. 🎉 Merged PR [#2](https://github.com/qdriven/innate-fe-examples/pull/2) in [qdriven/innate-fe-examples](https://github.com/qdriven/innate-fe-examples)
+2. 🗣 Commented on [#1](https://github.com/FireWoSpark/edu-workspace/issues/1#issuecomment-7944421467) in [FireWoSpark/edu-workspace](https://github.com/FireWoSpark/edu-workspace)
+3. 🗣 Commented on [#1](https://github.com/FireWoSpark/edu-workspace/issues/1#issuecomment-7943190584) in [FireWoSpark/edu-workspace](https://github.com/FireWoSpark/edu-workspace)
+4. ❗ Opened issue [#1](https://github.com/FireWoSpark/edu-workspace/issues/1) in [FireWoSpark/edu-workspace](https://github.com/FireWoSpark/edu-workspace)
+5. ❗ Opened issue [#17](https://github.com/variableway/innate-daily/issues/17) in [variableway/innate-daily](https://github.com/variableway/innate-daily)
 <!--END_SECTION:activity-->
 
 ---
